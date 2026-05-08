@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Home | Sophia Chen - Pink Elegant Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html">🏠 Home</a>
+            <a href="gallery.html">📸 Gallery</a>
+            <a href="about.html">💖 About Me</a>
+            <a href="skills.html">✨ Skills</a>
+            <a href="education.html">🎓 Education</a>
+            <a href="hobbies.html">🌸 Hobbies</a>
+            <a href="dreams.html" class="active">🌍 Dream</a>
+            <a href="contact.html">📬 Contact</a>
+            <a href="testimonials.html">⭐ Testimonials</a>
+            <a href="goals.html">🌱 Goals</a>
+        </div>
+    </nav>
+
+                <div class="goals-hero-text">
+                <h1 class="goals-glow-text">My Goals & Aspirations</h1>
+                <p class="goals-hero-subtitle">Dreaming big, setting intentions, and growing every single day</p>
+                <div class="goals-hero-badge">
+                    <span class="goals-badge-pink"><i class="fas fa-seedling"></i> Grow Daily</span>
+                    <span class="goals-badge-pink"><i class="fas fa-star"></i> Dream Big</span>
+                    <span class="goals-badge-pink"><i class="fas fa-heart"></i> Stay Positive</span>
+                </div>
+            </div>
+        </div>
+        <div class="goals-hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 64L60 69.3C120 75 240 85 360 80C480 75 600 53 720 48C840 43 960 53 1080 58.7C1200 64 1320 64 1380 64L1440 64L1440 120L1380 120C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120L0 120Z" fill="#fff0f5"/>
+            </svg>
+        </div>
+    </section>
+
+    <div class="goals-container">
+        <!-- Vision Statement -->
+        <div class="vision-section">
+            <div class="vision-card">
+                <i class="fas fa-quote-left vision-quote"></i>
+                <p class="vision-text">"I envision a life filled with creativity, purpose, and meaningful connections. Every day is a step closer to my dreams."</p>
+                <p class="vision-author">— Febie Grace</p>
+            </div>
+        </div>
+
+        <!-- Timeline / Progress Section -->
+        <div class="timeline-section">
+            <div class="section-title">
+                <h2><i class="fas fa-chart-line"></i> My Journey Timeline <i class="fas fa-calendar-alt"></i></h2>
+                <p>Tracking my progress and celebrating every milestone</p>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-progress" id="timelineProgress"></div>
+                <div class="timeline-items" id="timelineItems"></div>
+            </div>
+        </div>
+
+        <!-- Goals Grid (3 categories) -->
+        <div class="goals-categories">
+            <div class="section-title">
+                <h2><i class="fas fa-bullseye"></i> My Goals <i class="fas fa-heart"></i></h2>
+                <p>Short term, long term, and personal aspirations</p>
+            </div>
+            <div class="goals-grid" id="goalsGrid"></div>
+        </div>
+
+        <!-- Monthly Goal Tracker -->
+        <div class="monthly-tracker">
+            <div class="tracker-card">
+                <div class="tracker-header">
+                    <h3><i class="fas fa-check-circle"></i> Monthly Goal Tracker</h3>
+                    <p>How I'm doing this month</p>
+                </div>
+                <div class="tracker-progress-container">
+                    <div class="tracker-item">
+                        <div class="tracker-label">
+                            <span>Learning & Growth</span>
+                            <span id="learningPercent">75%</span>
+                        </div>
+                        <div class="tracker-bar-bg">
+                            <div class="tracker-bar-fill" id="learningBar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="tracker-item">
+                        <div class="tracker-label">
+                            <span>Creative Projects</span>
+                            <span id="creativePercent">60%</span>
+                        </div>
+                        <div class="tracker-bar-bg">
+                            <div class="tracker-bar-fill" id="creativeBar" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    <div class="tracker-item">
+                        <div class="tracker-label">
+                            <span>Self-Care & Wellness</span>
+                            <span id="wellnessPercent">85%</span>
+                        </div>
+                        <div class="tracker-bar-bg">
+                            <div class="tracker-bar-fill" id="wellnessBar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="tracker-item">
+                        <div class="tracker-label">
+                            <span>Networking & Connections</span>
+                            <span id="networkingPercent">50%</span>
+                        </div>
+                        <div class="tracker-bar-bg">
+                            <div class="tracker-bar-fill" id="networkingBar" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tracker-quote">
+                    <i class="fas fa-heart"></i> Every small step counts toward something great!
+                </div>
+            </div>
+        </div>
+
+        <!-- Positive Affirmations -->
+        <div class="affirmations-section">
+            <div class="affirmations-card">
+                <h3><i class="fas fa-smile"></i> Daily Affirmations <i class="fas fa-spa"></i></h3>
+                <div class="affirmation-container">
+                    <div class="affirmation-text" id="affirmationText">
+                        "I am capable of achieving anything I set my mind to."
+                    </div>
+                    <button class="affirmation-btn" id="newAffirmationBtn">
+                        <i class="fas fa-sync-alt"></i> New Affirmation
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quote Section -->
+        <div class="goals-quote-section">
+            <div class="goals-quote-card">
+                <i class="fas fa-quote-left goals-quote-icon"></i>
+                <div class="goals-quote-text">
+                    "The future belongs to those who believe in the beauty of their dreams."
+                </div>
+                <div class="goals-quote-author">— Eleanor Roosevelt 💕</div>
+                <div class="goals-quote-dream">✨ Keep dreaming, keep believing, keep growing ✨</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>🌸 Febie Grace Ywayan — Elegant Portfolio • Designed with love & pastel vibes 🌸</footer>
+    
+    <script src="></script>
+</body>
+</html>
